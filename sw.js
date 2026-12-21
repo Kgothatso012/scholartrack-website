@@ -1,8 +1,8 @@
 /* ScholarTrack Service Worker — Basic offline shell */
-const CACHE_NAME = 'scholartrack-v1';
+const CACHE_NAME = 'scholartrack-v2';
 const urlsToCache = [
-  '/scholartrack-website/',
-  '/scholartrack-website/index.html'
+  '/',
+  '/index.html'
 ];
 
 self.addEventListener('install', function(event) {

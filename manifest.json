@@ -2,12 +2,12 @@
   "name": "ScholarTrack",
   "short_name": "ScholarTrack",
   "description": "Two-sided marketplace connecting parents with verified private drivers. Real-time safety, emergency response, and investment-grade technology for South African school transport.",
-  "start_url": "/scholartrack-website/",
+  "start_url": "/",
   "display": "standalone",
   "background_color": "#0A2540",
   "theme_color": "#0A2540",
   "orientation": "portrait-primary",
-  "scope": "/scholartrack-website/",
+  "scope": "/",
   "icons": [
     {
       "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='24' fill='%230A2540'/><circle cx='96' cy='96' r='88' stroke='%23D4AF37' stroke-width='8' fill='none'/><path d='M48 96c0-26.5 21.5-48 48-48s48 21.5 48 48' stroke='%23D4AF37' stroke-width='8' fill='none'/><circle cx='96' cy='96' r='18' fill='%23D4AF37'/><path d='M96 114v30' stroke='%23D4AF37' stroke-width='8' stroke-linecap='round'/><path d='M48 144h96' stroke='%23D4AF37' stroke-width='8' stroke-linecap='round'/></svg>",
