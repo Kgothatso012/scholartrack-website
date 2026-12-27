@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /app/
+Disallow: /Auth/
+Disallow: /confirm
 
 Sitemap: https://malumetrack.co.za/sitemap.xml

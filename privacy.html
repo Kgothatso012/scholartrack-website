@@ -2,208 +2,185 @@
 <html lang="en-ZA"><head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Privacy Policy — ScholarTrack</title>
+<title>Privacy Policy — MalumeTrack</title>
+<meta name="description" content="How MalumeTrack collects, uses and protects personal information under POPIA."/>
+<link rel="canonical" href="https://malumetrack.co.za/privacy.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='116' fill='%2318181B'/><path d='M 116 388 L 116 168 Q 116 148 136 160 L 232 232 L 328 160 Q 348 148 348 168 L 348 388' fill='none' stroke='%23D97706' stroke-width='52' stroke-linecap='round' stroke-linejoin='round'/><path d='M 156 388 L 356 388' fill='none' stroke='%23FBB824' stroke-width='10' stroke-linecap='round' stroke-dasharray='28 20'/></svg>">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<meta name="theme-color" content="#09090B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--amber:#D97706;--black:#09090B;--surface:#111118;--surface-2:#18181F;--white:#FAFAFA;--muted:#A1A1AA}
+:root{
+  --zinc-950:#09090B;--zinc-900:#18181B;--zinc-800:#27272A;--zinc-700:#3F3F46;
+  --zinc-500:#71717A;--zinc-400:#A1A1AA;--zinc-300:#D4D4D8;--zinc-50:#FAFAFA;
+  --amber:#D97706;--amber-light:#FBB824;
+  --font-display:'Syne',sans-serif;--font-body:'DM Sans',sans-serif;--font-mono:'DM Mono',monospace;
+  --r-sm:10px;--r-lg:20px;
+  --border-amber:rgba(217,119,6,.28)
+}
 *{box-sizing:border-box}
-body{margin:0;background:var(--black);color:var(--white);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
-.wrap{max-width:760px;margin:0 auto;padding:48px 24px 96px}
+body{margin:0;background:var(--zinc-950);color:var(--zinc-300);font-family:var(--font-body);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px 6rem}
 a{color:var(--amber);text-decoration:none}
-a:hover{text-decoration:underline}
-header{display:flex;align-items:center;gap:10px;margin-bottom:8px}
-header .dot{width:12px;height:12px;border-radius:3px;background:var(--amber)}
-header .name{font-weight:800;letter-spacing:.04em;font-size:1.05rem}
-h1{font-size:1.9rem;letter-spacing:-.01em;margin:.2em 0 .1em}
-h2{font-size:1.2rem;color:var(--amber);margin:2.2em 0 .6em;letter-spacing:.01em}
-p,li{color:#E4E4E7}
-p{margin:.6em 0}
-ul{padding-left:1.3em}
-li{margin:.35em 0}
-hr{border:none;border-top:1px solid #27272A;margin:2.4em 0}
-code{background:var(--surface-2);padding:.12em .4em;border-radius:5px;font-size:.9em;color:var(--amber)}
-.foot{margin-top:3rem;padding-top:1.5rem;border-top:1px solid #27272A;color:var(--muted);font-size:.85rem}
+a:hover{color:var(--amber-light);text-decoration:underline}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:4px}
+.top{display:flex;align-items:center;gap:.6rem;padding:2rem 0;border-bottom:1px solid var(--zinc-800)}
+.brand-mark{width:26px;height:26px;flex-shrink:0}
+.brand-word{font-family:var(--font-display);font-size:1rem;font-weight:700;letter-spacing:-.01em;color:var(--zinc-50);margin-right:auto}
+.brand-word b{font-weight:700;color:var(--amber)}
+.back{font-family:var(--font-mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--zinc-500);transition:color .2s linear}
+.back:hover{color:var(--amber);text-decoration:none}
+h1{font-family:var(--font-display);font-size:clamp(2rem,5vw,2.7rem);font-weight:800;letter-spacing:-.03em;line-height:1.05;color:var(--zinc-50);margin:3rem 0 1rem}
+.meta{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--zinc-500);display:flex;gap:.9rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.meta b{color:var(--amber);font-weight:500}
+h2{font-family:var(--font-display);font-size:1.22rem;font-weight:700;letter-spacing:-.015em;color:var(--zinc-50);margin:3rem 0 .85rem;padding-top:1.6rem;border-top:1px solid var(--zinc-800)}
+p{margin:.85em 0;max-width:65ch}
+strong{color:var(--zinc-50);font-weight:600}
+ul{padding-left:1.15em;margin:.85em 0}
+li{margin:.5em 0}
+li::marker{color:var(--amber)}
+code{font-family:var(--font-mono);font-size:.85em;background:var(--zinc-900);border:1px solid var(--zinc-800);padding:.1em .4em;border-radius:6px;color:var(--amber-light);white-space:nowrap}
+.foot{margin-top:4rem;padding-top:1.5rem;border-top:1px solid var(--zinc-800);font-family:var(--font-mono);font-size:.72rem;letter-spacing:.08em;color:var(--zinc-500)}
+@media(max-width:600px){body{font-size:16px}.wrap{padding:0 18px 4rem}}
 </style></head><body>
 <div class="wrap">
-<header><span class="dot"></span><span class="name">SCHOLARTRACK</span></header>
-<h1>ScholarTrack Privacy Policy</h1>
+<div class="top">
+  <svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="116" fill="#18181B"/><path d="M 116 388 L 116 168 Q 116 148 136 160 L 232 232 L 328 160 Q 348 148 348 168 L 348 388" fill="none" stroke="#D97706" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/><path d="M 156 388 L 356 388" fill="none" stroke="#FBB824" stroke-width="10" stroke-linecap="round" stroke-dasharray="28 20"/></svg>
+  <span class="brand-word">Malume<b>Track</b></span>
+  <a class="back" href="./">← Back to site</a>
+</div>
+<h1>Privacy Policy</h1>
+<div class="meta"><span><b>Version 1.0</b></span><span>Effective 9 August 2026</span><span>POPIA</span></div>
 
-<p><strong>Version 1.0</strong> · Effective date: 9 August 2026</p>
+<p>MalumeTrack (&quot;we&quot;, &quot;us&quot;, &quot;the Operator&quot;) is MalumeTrack (Pty) Ltd. We operate two things, and this policy covers both: the MalumeTrack mobile application (&quot;the App&quot;), a school-transport coordination service that connects parents with drivers and shares live trip location for child safety; and this website (<code>malumetrack.co.za</code>), which carries enquiry, contact and cost-calculator forms. This policy explains what personal information we process, why, and the rights you have under the Protection of Personal Information Act, 2013 (POPIA) and the Constitution of the Republic of South Africa.</p>
 
-<p>ScholarTrack (&quot;we&quot;, &quot;us&quot;, &quot;the Operator&quot;) operates the MalumeScholarTrack</p>
-<p>mobile application (&quot;the App&quot;), a school-transport coordination service that</p>
-<p>connects parents with drivers and shares live trip location for child safety.</p>
-<p>This policy explains what personal information we process, why, and the rights</p>
-<p>you have under the Protection of Personal Information Act, 2013 (POPIA) and the</p>
-<p>Constitution of the Republic of South Africa.</p>
+<p>By creating an account you consent to the processing described here. You can withdraw consent at any time (see <strong>Your rights</strong>). The App records your <code>consent_version</code>; if we update this policy we will ask you to accept the new version before you continue using the App.</p>
 
-<p>By creating an account you consent to the processing described here. You can</p>
-<p>withdraw consent at any time (see <strong>Your rights</strong>). The App records your</p>
-<p><code>consent_version</code>; if we update this policy we will ask you to accept the new</p>
-<p>version before you continue using the App.</p>
-
-<hr/>
+<p>If you submit a form on this website you consent to the processing described in <strong>Section 2A</strong> and <strong>Section 3A</strong>. The website records the fact that you ticked the consent box, the version of this policy in force when you did so, and the date and time of your submission, alongside your enquiry.</p>
 
 <h2>1. Responsible party and Information Officer</h2>
 
-<p><strong>Operator:</strong> <code>[Legal entity name]</code> (&quot;ScholarTrack&quot;)</p>
-<p><strong>Physical address:</strong> <code>[street, suburb, city, RSA]</code></p>
-<p><strong>Email:</strong> <code>privacy@scholartrack.co.za</code></p>
+<p><strong>Operator:</strong> <code>MalumeTrack (Pty) Ltd</code> (&quot;MalumeTrack&quot;)<br>
+<strong>Physical address:</strong> <code>6790 Blackpool Street, Soshanguve, Pretoria, Gauteng 0152, South Africa</code><br>
+<strong>Telephone / WhatsApp:</strong> <a href="tel:+27695337778"><code>+27 69 533 7778</code></a></p>
 
-<p><strong>Information Officer:</strong> <code>[IO name]</code></p>
-<p><strong>IO email:</strong> <code>io@scholartrack.co.za</code> · <strong>IO phone:</strong> <code>[+27 …]</code></p>
+<p><strong>Information Officer:</strong> MalumeTrack (Pty) Ltd has a designated Information Officer. We do not publish an individual Information Officer&#x27;s name or a personal e-mail address on this site. Address Information Officer requests, data-subject requests and POPIA complaints to the Information Officer through the telephone / WhatsApp number above or by post to the physical address above, marking the envelope &quot;Attention: Information Officer&quot;.</p>
 
-<p>The Information Officer is registered with, and complaints may be lodged with,</p>
-<p>the Information Regulator (South Africa): <strong>inforegulator.org.za</strong>,</p>
-<p><code>complaints@inforegulator.org.za</code>, +27 (0)12 406 8300, JD House, 27</p>
-<p>Stiemens Street, Brooklyn, Pretoria.</p>
+<p><strong>Company registration particulars:</strong> the CIPC registration number and VAT number are not published on this site. They are available on request through the telephone / WhatsApp channel above or against the postal address above, and are set out on the licence agreement and invoice we issue.</p>
 
-<hr/>
+<p>The Information Officer is registered with, and complaints may be lodged with, the Information Regulator (South Africa): <strong>inforegulator.org.za</strong>, <code>complaints@inforegulator.org.za</code>, +27 (0)12 406 8300, JD House, 27 Stiemens Street, Brooklyn, Pretoria.</p>
 
 <h2>2. Personal information we collect</h2>
 
-<p><strong>Account information:</strong> full name, email address, mobile number, and your</p>
-<p>role (parent / driver / admin).</p>
+<p><strong>Account information:</strong> full name, email address, mobile number, and your role (parent / driver / admin).</p>
 
-<p><strong>If you are a parent:</strong> your children&#x27;s full name, school, grade, and the</p>
-<p>parent–child link; emergency contacts (name, phone, relationship); and trip</p>
-<p>records (assigned driver, child, pickup/dropoff addresses and coordinates,</p>
-<p>scheduled and actual times, status).</p>
+<p><strong>If you are a parent:</strong> your children&#x27;s full name, school, grade, and the parent–child link; emergency contacts (name, phone, relationship); and trip records (assigned driver, child, pickup/dropoff addresses and coordinates, scheduled and actual times, status).</p>
 
-<p><strong>If you are a driver:</strong> RSA ID number, driving licence number, Professional</p>
-<p>Driving Permit (PDP) number, vehicle details, and compliance documents; your</p>
-<p>availability and trip assignments.</p>
+<p><strong>If you are a driver:</strong> RSA ID number, driving licence number, Professional Driving Permit (PDP) number, vehicle details, and compliance documents; your availability and trip assignments.</p>
 
-<p><strong>Precise location:</strong> while a trip is in progress the App collects precise</p>
-<p>geographical location from the driver&#x27;s device and shares it with the child&#x27;s</p>
-<p>parent and the assigned driver so the parent can see the child&#x27;s position and</p>
-<p>receive arrival (geofence) alerts. Location is collected for the driver while a</p>
-<p>trip is active, including when the App is in the background, and is not</p>
-<p>collected outside active trips.</p>
+<p><strong>Precise location:</strong> while a trip is in progress the App collects precise geographical location from the driver&#x27;s device and shares it with the child&#x27;s parent and the assigned driver so the parent can see the child&#x27;s position and receive arrival (geofence) alerts. Location is collected for the driver while a trip is active, including when the App is in the background, and is not collected outside active trips.</p>
 
-<p><strong>Safety events:</strong> SOS / panic alerts, geofence entry/exit events, and the</p>
-<p>location at which they were raised.</p>
+<p><strong>Safety events:</strong> SOS / panic alerts, geofence entry/exit events, and the location at which they were raised.</p>
 
-<p><strong>Payments:</strong> payment amount, status and reference. Card data is handled by</p>
-<p>Paystack; we do not store full card numbers.</p>
+<p><strong>Payments:</strong> payment amount, status and reference. Card data is handled by Paystack; we do not store full card numbers.</p>
 
-<p><strong>Device and usage:</strong> Expo push-notification token, device type, and</p>
-<p>service-usage logs needed to operate and secure the App.</p>
+<p><strong>Device and usage:</strong> Expo push-notification token, device type, and service-usage logs needed to operate and secure the App.</p>
 
-<hr/>
+<h3>2A. Personal information collected by this website</h3>
+
+<p>This website has three forms. Each collects only what we need to answer you:</p>
+
+<ul>
+<li><strong>Enquiry form</strong> (homepage): your full name, e-mail address, mobile number, area / suburb, vehicle type, number of children, your role (parent, driver or school), and any message you write. The number of children and vehicle type are optional and are used only to size a quotation for school transport.</li>
+<li><strong>Contact form</strong> (<code>contact.html</code>): your full name, e-mail address, mobile number and message, plus the school name where you choose to give it.</li>
+<li><strong>Cost calculator</strong> (<code>calculator.html</code>): if you choose to send us a calculation, your full name, e-mail address, WhatsApp number, school name, and the route figures you entered.</li>
+</ul>
+
+<p>Every one of these forms asks you to tick a consent box before it will send. The consent box, the policy version in force at that moment, and the date and time of the submission are recorded with your enquiry, so we can show that you consented.</p>
+
+<p>We do not set advertising cookies on this website and we do not run third-party advertising or tracking pixels.</p>
 
 <h2>3. Why we process it (purpose and legal basis)</h2>
 
 <ul>
-<li><strong>To provide the service</strong> (contract): matching parents and drivers,</li>
-<p>  scheduling trips, and recording trip history.</p>
-<li><strong>For child safety</strong> (consent and legitimate interest): live location</li>
-<p>  sharing during trips, geofence arrival alerts, and SOS.</p>
-<li><strong>For driver verification and compliance</strong> (legal obligation): validating</li>
-<p>  RSA ID numbers and driver credentials.</p>
+<li><strong>To provide the service</strong> (contract): matching parents and drivers, scheduling trips, and recording trip history.</li>
+<li><strong>For child safety</strong> (consent and legitimate interest): live location sharing during trips, geofence arrival alerts, and SOS.</li>
+<li><strong>For driver verification and compliance</strong> (legal obligation): validating RSA ID numbers and driver credentials.</li>
 <li><strong>To process payments</strong> (contract): through Paystack.</li>
-<li><strong>To keep the App secure and functioning</strong> (legitimate interest): error</li>
-<p>  monitoring, fraud prevention, and service reliability.</p>
+<li><strong>To keep the App secure and functioning</strong> (legitimate interest): error monitoring, fraud prevention, and service reliability.</li>
 </ul>
 
-<hr/>
+<h3>3A. Why we process website enquiry data</h3>
+
+<ul>
+<li><strong>Lawful basis: your consent.</strong> The consent checkbox on each website form is the basis on which we process your name, contact details and the enquiry content. Without it we do not receive the form.</li>
+<li><strong>Purpose:</strong> to respond to your enquiry, to prepare and send you a school transport quotation, to answer questions about the service, and to keep a record of the consent you gave.</li>
+<li><strong>No secondary use:</strong> we do not sell your details, and we do not add you to a marketing list without a separate opt-in.</li>
+<li><strong>Withdrawal:</strong> you may withdraw consent at any time by asking us to delete your enquiry record (see <strong>Section 8</strong>). We will stop processing on request and delete the record within the retention period set out in <strong>Section 6</strong>.</li>
+</ul>
 
 <h2>4. Children&#x27;s personal information</h2>
 
-<p>The App&#x27;s purpose is children&#x27;s transport. Children&#x27;s data (name, school,</p>
-<p>location during a trip) is provided and consented to by the parent or legal</p>
-<p>guardian. We process it only to deliver the trip and the safety features. A</p>
-<p>child&#x27;s location is visible only to that child&#x27;s parent, the assigned driver,</p>
-<p>and authorised administrators. We do not market to children and do not create</p>
-<p>behavioural profiles of children.</p>
-
-<hr/>
+<p>The App&#x27;s purpose is children&#x27;s transport. Children&#x27;s data (name, school, location during a trip) is provided and consented to by the parent or legal guardian. We process it only to deliver the trip and the safety features. A child&#x27;s location is visible only to that child&#x27;s parent, the assigned driver, and authorised administrators. We do not market to children and do not create behavioural profiles of children.</p>
 
 <h2>5. Sharing and recipients</h2>
 
 <p>We do not sell personal information. We share it only as needed to operate:</p>
 
 <ul>
+<li><strong>Web3Forms</strong> (<code>api.web3forms.com</code>) — third-party web form service. The enquiry, contact and calculator forms on this website are delivered by our browser directly to Web3Forms, which receives the fields listed in <strong>Section 2A</strong> (name, e-mail address, mobile number, area / suburb, vehicle type, number of children, role, message, school name, and the calculator figures) together with the consent value and the policy version. Web3Forms forwards the enquiry to our own mailbox, where we deal with it as the Operator. <strong>Your website enquiry data is therefore processed by Web3Forms as well as by Supabase and Google</strong>, and not by those two alone.</li>
 <li><strong>Supabase</strong> — database and authentication hosting (responsible processor).</li>
 <li><strong>Google</strong> — Maps and Places APIs for addresses and routing.</li>
 <li><strong>Paystack</strong> — payment processing.</li>
 <li><strong>Expo</strong> — push notification delivery.</li>
 </ul>
 
-<p>Each processor processes data under instructions from us and is bound to</p>
-<p>protect it. The processors listed above may process data outside South Africa</p>
-<p>(Supabase and Google in the United States; Paystack in Nigeria and other</p>
-<p>supported regions; Expo in the United States). We permit these transfers</p>
-<p>under section 72 of POPIA because they are necessary for the performance of</p>
-<p>our contract with you (providing the App&#x27;s services) and for the proper</p>
-<p>performance of our obligations to you. We require each processor to maintain</p>
+<p>Each processor processes data under instructions from us and is bound to protect it. The processors listed above may process data outside South Africa (Web3Forms and Supabase and Google in the United States; Paystack in Nigeria and other supported regions; Expo in the United States). We permit these transfers under section 72 of POPIA because they are necessary for the performance of our contract with you (providing the App&#x27;s services, and receiving and answering your website enquiry) and for the proper performance of our obligations to you. We require each processor to maintain appropriate technical and organisational security measures, to limit processing to our instructions, and to notify us of a security incident affecting your personal information. Because Web3Forms delivers website enquiries directly from your browser, that transfer is initiated by you when you press submit; you can withdraw it at any time by asking us to delete your enquiry record.</p>
 
-<p>We may disclose information where required by law (for example a lawful request</p>
-<p>from the South African Police Service or a court order).</p>
-
-<hr/>
+<p>We may disclose information where required by law (for example a lawful request from the South African Police Service or a court order).</p>
 
 <h2>6. Retention</h2>
 
 <ul>
 <li><strong>Active account data:</strong> while your account is active.</li>
-<li><strong>Live driver location (driver_tracking):</strong> during the active trip and for</li>
-<p>  <strong>90 days</strong> afterwards, then deleted.</p>
+<li><strong>Live driver location (driver_tracking):</strong> during the active trip and for <strong>90 days</strong> afterwards, then deleted.</li>
 <li><strong>Trip records:</strong> <strong>12 months</strong> after completion.</li>
 <li><strong>Payment records:</strong> <strong>5 years</strong> (financial-record-keeping obligations).</li>
-<li><strong>Marketing leads:</strong> <strong>90 days</strong>, then deleted.</li>
+<li><strong>Website enquiries, contact-form submissions and calculator requests:</strong> <strong>90 days</strong> from our last reply, then deleted from our records. We ask Web3Forms to delete the delivered message at the same point. If you ask us to delete your enquiry earlier, we do so.</li>
+<li><strong>Consent records for website enquiries:</strong> the fact that you consented, the policy version you consented to, and the timestamp of your submission, kept for as long as the enquiry and for <strong>90 days</strong> afterwards, so that we can evidence your consent.</li>
 <li><strong>Consent records:</strong> for the life of the account.</li>
-<li><strong>Deleted-account audit:</strong> we keep a permanent record that an account was</li>
-<p>  deleted (user id, role, email, date) to meet our accountability</p>
-<p>  obligations; no account contents are retained after deletion.</p>
+<li><strong>Deleted-account audit:</strong> we keep a permanent record that an account was deleted (user id, role, email, date) to meet our accountability obligations; no account contents are retained after deletion.</li>
 </ul>
-
-<hr/>
 
 <h2>7. Security</h2>
 
-<p>We protect personal information with row-level security on the database,</p>
-<p>encryption in transit (TLS), separation of the public (anon) key from</p>
-<p>service-role access, and least-privilege access. Only the Information Officer</p>
-<p>and authorised administrators can access the backend. If a security breach</p>
-<p>likely to affect your rights occurs, we will notify affected data subjects and</p>
-<p>the Information Regulator as required by POPIA.</p>
+<p>We protect personal information with row-level security on the database, encryption in transit (TLS), separation of the public (anon) key from service-role access, and least-privilege access. Only the Information Officer and authorised administrators can access the backend. If we become aware of a security breach affecting personal information, we will notify the Information Regulator <strong>as soon as reasonably practicable</strong>, and where the breach is likely to affect your rights or freedoms we will notify the affected data subjects <strong>as soon as reasonably practicable</strong>. Our website enquiries are sent over TLS to Web3Forms; they are not end-to-end encrypted beyond that.</p>
 
-<hr/>
-
-<h2>8. Your rights (POPIA)</h2>
+<h2 id="popia">8. Your rights (POPIA)</h2>
 
 <p>You may, free of charge and at reasonable intervals:</p>
 
 <ul>
 <li><strong>Access</strong> your data — in the App: <strong>Settings → Data &amp; Privacy → Export my data</strong> (returns your profile, children, trips, emergency contacts, payments, tracking and consents as JSON).</li>
-<li><strong>Correct</strong> inaccurate data — via your profile or by contacting the</li>
-<p>  Information Officer.</p>
-<li><strong>Delete (erasure)</strong> — <strong>Settings → Data &amp; Privacy → Delete my account</strong>.</li>
-<p>  This permanently erases your data and removes your account; an audit record</p>
-<p>  of the deletion is kept.</p>
+<li><strong>Correct</strong> inaccurate data — via your profile or by contacting the Information Officer.</li>
+<li><strong>Delete (erasure)</strong> — <strong>Settings → Data &amp; Privacy → Delete my account</strong>. This permanently erases your data and removes your account; an audit record of the deletion is kept. For a website enquiry, ask us to delete it and we will remove it from our records and ask our form processor to delete the delivered message.</li>
 <li><strong>Object</strong> to processing for legitimate interests.</li>
-<li><strong>Withdraw consent</strong> at any time — withdraw location consent in Settings or</li>
-<p>  delete your account. Withdrawal does not affect processing before withdrawal.</p>
-<li><strong>Lodge a complaint</strong> with the Information Regulator if you are not</li>
-<p>  satisfied with our response.</p>
+<li><strong>Withdraw consent</strong> at any time — withdraw location consent in Settings or delete your account. Withdrawal does not affect processing before withdrawal.</li>
+<li><strong>Lodge a complaint</strong> with the Information Regulator if you are not satisfied with our response.</li>
 </ul>
 
-<p>To exercise any right, email <code>privacy@scholartrack.co.za</code>.</p>
-
-<hr/>
+<p>To exercise any right, contact the Information Officer on <a href="tel:+27695337778"><code>+27 69 533 7778</code></a> (call or WhatsApp) or write to MalumeTrack (Pty) Ltd, Attention: Information Officer, 6790 Blackpool Street, Soshanguve, Pretoria, Gauteng 0152, South Africa. If your request concerns an enquiry you submitted through this website rather than the App, tell us which one and we will deal with it on that basis. We respond to data-subject requests within a reasonable period and record each request and its outcome.</p>
 
 <h2>9. Changes to this policy</h2>
 
-<p>We may update this policy. When we do, the App will ask you to accept the new</p>
-<p>version (the <code>CONSENT_VERSION</code> is bumped) before you continue. The current</p>
-<p>version is always available at <code>scholartrack.co.za/privacy</code>.</p>
-
-<hr/>
+<p>We may update this policy. When we do, the App will ask you to accept the new version (the <code>CONSENT_VERSION</code> is bumped) before you continue. On the website, each form records the version of this policy in force when you submit it, and we ask you to tick the consent box again on your next submission after a change. The current version is always available at <code>malumetrack.co.za/privacy.html</code>.</p>
 
 <h2>10. Contact</h2>
 
-<p>Questions about this policy or your data: <strong>Information Officer</strong>, <code>io@scholartrack.co.za</code>,</p>
-<p><code>[phone]</code>. Complaints: Information Regulator, <code>inforegulator.org.za</code>.</p>
+<p>Questions about this policy or your data: <strong>Information Officer</strong>, MalumeTrack (Pty) Ltd — telephone / WhatsApp <a href="tel:+27695337778"><code>+27 69 533 7778</code></a>, or by post to 6790 Blackpool Street, Soshanguve, Pretoria, Gauteng 0152, South Africa. Complaints: Information Regulator, <code>inforegulator.org.za</code>.</p>
 
-<div class="foot">ScholarTrack · Every Child, Accounted For · <a href="/">scholartrack.co.za</a></div>
+<div class="foot">MalumeTrack · Every Child, Accounted For · <a href="./">malumetrack.co.za</a></div>
 </div></body></html>

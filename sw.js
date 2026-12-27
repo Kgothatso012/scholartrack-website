@@ -1,8 +1,19 @@
-/* ScholarTrack Service Worker — Basic offline shell */
-const CACHE_NAME = 'scholartrack-v2';
+/* MalumeTrack Service Worker — Basic offline shell */
+const CACHE_NAME = 'malumetrack-v10';
 const urlsToCache = [
   '/',
-  '/index.html'
+  '/index.html',
+  '/calculator.html',
+  '/pricing.html',
+  '/faq.html',
+  '/features/sos-emergency.html',
+  '/features/live-tracking.html',
+  '/for-schools.html',
+  '/for-drivers.html',
+  '/for-parents.html',
+  '/about.html',
+  '/contact.html',
+  '/og.png'
 ];
 
 self.addEventListener('install', function(event) {
@@ -14,6 +25,7 @@ self.addEventListener('install', function(event) {
 });
 
 self.addEventListener('fetch', function(event) {
+  if (/^\/(app|Auth|App|confirm)(\/|$)/.test(new URL(event.request.url).pathname)) return; // web app files: network only, never cached here
   event.respondWith(
     caches.match(event.request).then(function(response) {
       if (response) return response;

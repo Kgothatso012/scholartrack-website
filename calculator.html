@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>School Transport Cost Calculator | Roster &amp; Route Cost | MalumeTrack</title>
+<meta name="description" content="Free school transport cost calculator for South Africa. How much you pay per learner per month, how many vehicles and drivers a route needs, and what MalumeTrack costs on top.">
+<link rel="canonical" href="https://malumetrack.co.za/calculator.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MalumeTrack">
+<meta property="og:title" content="School Transport Cost Calculator | MalumeTrack">
+<meta property="og:description" content="Per-learner monthly transport cost, vehicles and drivers needed, and what safety tracking adds.">
+<meta property="og:url" content="https://malumetrack.co.za/calculator.html">
+<meta property="og:locale" content="en_ZA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="School Transport Cost Calculator | MalumeTrack">
+<meta name="twitter:description" content="Per-learner monthly transport cost, vehicles and drivers needed, and what safety tracking adds.">
+<meta name="geo.region" content="ZA-GT">
+<meta name="geo.placename" content="Soshanguve, Gauteng">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"School Transport Cost Calculator","url":"https://malumetrack.co.za/calculator.html","applicationCategory":"BusinessApplication","operatingSystem":"Any","description":"Calculates monthly school transport cost per learner, vehicles and drivers required per route, and the cost of MalumeTrack safety tracking for a school.","publisher":{"@type":"Organization","name":"MalumeTrack","url":"https://malumetrack.co.za","logo":{"@type":"ImageObject","url":"https://malumetrack.co.za/icon-192.png"}},"offers":{"@type":"Offer","price":"0","priceCurrency":"ZAR","description":"Free to use"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"MalumeTrack","url":"https://malumetrack.co.za","logo":"https://malumetrack.co.za/icon-192.png","description":"Two-sided marketplace connecting schools with verified school transport drivers in South Africa.","address":{"@type":"PostalAddress","streetAddress":"6790 Blackpool Street","addressLocality":"Soshanguve","addressRegion":"Gauteng","postalCode":"0152","addressCountry":"ZA"},"contactPoint":{"@type":"ContactPoint","telephone":"+27695337778","contactType":"sales","areaServed":"ZA","availableLanguage":["en"]}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://malumetrack.co.za/"},{"@type":"ListItem","position":2,"name":"Calculator","item":"https://malumetrack.co.za/calculator.html"}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='116' fill='%2318181B'/><path d='M 116 388 L 116 168 Q 116 148 136 160 L 232 232 L 328 160 Q 348 148 348 168 L 348 388' fill='none' stroke='%23D97706' stroke-width='52' stroke-linecap='round' stroke-linejoin='round'/><path d='M 156 388 L 356 388' fill='none' stroke='%23FBB824' stroke-width='10' stroke-linecap='round' stroke-dasharray='28 20'/></svg>">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="manifest" href="manifest.json">
+<style>
+:root{
+  --zinc-950:#09090B;--zinc-900:#18181B;--zinc-800:#27272A;--zinc-700:#3F3F46;--zinc-600:#52525B;
+  --zinc-500:#71717A;--zinc-400:#A1A1AA;--zinc-300:#D4D4D8;--zinc-200:#E4E4E7;--zinc-100:#F4F4F5;--zinc-50:#FAFAFA;
+  --black:var(--zinc-950);--surface:var(--zinc-900);--surface-2:var(--zinc-800);--border:var(--zinc-800);
+  --white:var(--zinc-50);--slate:var(--zinc-400);--slate-dim:var(--zinc-600);
+  --amber:#D97706;--amber-light:#FBB824;--amber-dark:#92400E;--gold:var(--amber-light);
+  --green-live:#22C55E;--live:#22C55E;--red-sos:#DC2626;--sos:#DC2644;--sos-bright:#EF4444;
+  --blue-route:#3B82F6;--info:var(--zinc-600);
+  --font-display:'Syne',sans-serif;--font-body:'DM Sans',sans-serif;--font-mono:'DM Mono',monospace;
+  --clash:var(--font-display);--general:var(--font-body);--mono:var(--font-mono);
+  --safe-lt:rgba(217,119,6,.10);--muted:var(--zinc-500);--text:var(--zinc-50);--bg:var(--zinc-950);--trust:var(--zinc-50);
+  --r-sm:10px;--r-md:14px;--r-lg:20px;--r-xl:28px;--r-pill:999px;
+  --ease:cubic-bezier(0.16,1,0.3,1);
+  --shadow-sm:0 1px 2px rgba(0,0,0,.3);--shadow-md:0 12px 30px -12px rgba(0,0,0,.55);--shadow-lg:0 30px 60px -20px rgba(0,0,0,.6);
+  /* legacy aliases — resolve names used by rules written against the old palette */
+  --safe:var(--green-live);
+  --green-lt:rgba(34,197,94,.10);
+  --amber-lt:rgba(217,119,6,.10);
+  --amber-glow:rgba(217,119,6,.12);
+  --border-amber:rgba(217,119,6,.28);
+  --border-hi:rgba(255,255,255,.10);
+  --glass:rgba(24,24,27,.6);
+  --glass-line:rgba(255,255,255,.10);
+}
+  body{background:var(--zinc-950);color:var(--zinc-50);font-family:'DM Sans',sans-serif}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 1.25rem 5rem}
+  .hero{padding:4.5rem 0 2.5rem;border-bottom:1px solid var(--zinc-800)}
+  .tag{font-family:'DM Mono',monospace;font-size:.6rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin-bottom:.9rem}
+  h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(2rem,5vw,3.4rem);letter-spacing:-.03em;line-height:1.05;margin:0 0 1rem}
+  h1 .d{color:var(--amber)}
+  .lede{max-width:60ch;font-size:1.02rem;color:var(--zinc-400);line-height:1.7}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:2.2rem}
+  @media(max-width:860px){.grid{grid-template-columns:1fr}}
+  .panel{background:var(--zinc-900);border:1px solid var(--zinc-800);border-radius:var(--r-lg);padding:1.6rem}
+  .panel h2{font-family:'Syne',sans-serif;font-size:1.15rem;font-weight:700;letter-spacing:-.02em;margin:0 0 .3rem}
+  .panel .hint{font-size:.78rem;color:var(--zinc-500);margin:0 0 1.3rem;line-height:1.6}
+  .fld{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.95rem}
+  .fld label{font-family:'DM Mono',monospace;font-size:.56rem;font-weight:500;letter-spacing:.13em;text-transform:uppercase;color:var(--zinc-400)}
+  .fld input,.fld select{font-family:'DM Sans',sans-serif;font-size:.9rem;padding:.7rem .85rem;border-radius:var(--r-sm);border:1px solid var(--zinc-700);background:var(--zinc-950);color:var(--zinc-50);outline:none;width:100%}
+  .fld input:focus,.fld select:focus{border-color:var(--amber)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+  .note{font-size:.72rem;color:var(--zinc-600);line-height:1.55}
+  .res{background:var(--zinc-900);border:1px solid var(--zinc-800);border-radius:var(--r-lg);padding:1.6rem}
+  .big{font-family:'Syne',sans-serif;font-weight:800;font-size:2.6rem;letter-spacing:-.03em;color:var(--amber);line-height:1}
+  .biglbl{font-family:'DM Mono',monospace;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--zinc-500);margin-bottom:.3rem}
+  .kpi{display:flex;justify-content:space-between;gap:1rem;padding:.72rem 0;border-bottom:1px solid var(--zinc-800);font-size:.86rem}
+  .kpi:last-child{border-bottom:0}
+  .kpi span{color:var(--zinc-400)}
+  .kpi b{font-family:'DM Mono',monospace;font-weight:500;color:var(--zinc-50);text-align:right}
+  .kpi b.amber{color:var(--amber)}
+  .callout{margin-top:1.2rem;padding:1rem 1.1rem;border-radius:var(--r-md);border:1px solid rgba(217,119,6,.28);background:rgba(217,119,6,.08);font-size:.83rem;line-height:1.65;color:var(--zinc-300)}
+  .callout b{color:var(--amber)}
+  .cta{margin-top:1.4rem;display:block;text-align:center;font-family:'DM Mono',monospace;font-size:.72rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase;padding:.9rem;border-radius:var(--r-pill);background:var(--amber);color:var(--zinc-950);border:0;cursor:pointer;transition:background .2s}
+  .cta:hover{background:var(--amber-light)}
+  .cta.ghost{background:transparent;color:var(--zinc-300);border:1px solid var(--zinc-700)}
+  .wa{display:block;text-align:center;margin-top:.6rem;font-family:'DM Mono',monospace;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--amber);text-decoration:none}
+  .exp{margin-top:1.6rem;font-size:.78rem;color:var(--zinc-400);line-height:1.7}
+  .exp b{color:var(--zinc-200)}
+  .foot{margin-top:4rem;padding-top:1.6rem;border-top:1px solid var(--zinc-800);font-size:.76rem;color:var(--zinc-500);line-height:1.7}
+  .foot a{color:var(--amber)}
+  .top{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 0}
+  .brand{display:flex;align-items:center;gap:.5rem;font-family:'Syne',sans-serif;font-weight:700;font-size:1.05rem;color:var(--zinc-50);text-decoration:none}
+  .brand b{color:var(--amber);font-weight:700}
+  .navlink{font-family:'DM Mono',monospace;font-size:.62rem;letter-spacing:.13em;text-transform:uppercase;color:var(--zinc-400);text-decoration:none}
+  .navlink:hover{color:var(--amber)}
+  .err{color:var(--red-sos);font-size:.75rem;margin-top:.4rem;display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <a class="brand" href="/"><svg width="22" height="22" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M6 26V9.5q0-2 1.7-.9l6.6 5.1 6.6-5.1q1.7-1.1 1.7.9V26" stroke="#D97706" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 13.5l8 5.6" stroke="#D97706" stroke-width="2.4" stroke-linecap="round"/></svg><span>Malume<b>Track</b></span></a>
+    <a class="navlink" href="/">← Back to site</a>
+  </div>
+
+  <section class="hero">
+    <div class="tag">Cost Calculator — No Sign-up</div>
+    <h1>What does school transport<br><span class="d">really cost you?</span></h1>
+    <p class="lede">Per learner, per month, per route — before you add safety tracking. Put your numbers in and see what the transport actually costs, how many vehicles and drivers it needs, and what MalumeTrack adds on top of it.</p>
+  </section>
+
+  <div class="grid">
+    <!-- LEFT: inputs -->
+    <div class="panel">
+      <h2>Your route</h2>
+      <p class="hint">Everything here is yours to change. No sign-up needed. Your numbers stay in your browser until you choose to send them to us.</p>
+
+      <div class="fld">
+        <label for="learners">Learners on your route</label>
+        <input id="learners" type="number" min="1" max="600" step="1" value="60">
+      </div>
+
+      <div class="row2">
+        <div class="fld">
+          <label for="seats">Seats per vehicle</label>
+          <input id="seats" type="number" min="1" max="60" step="1" value="20">
+        </div>
+        <div class="fld">
+          <label for="km">Route distance (km, return)</label>
+          <input id="km" type="number" min="1" max="400" step="1" value="24">
+        </div>
+      </div>
+
+      <div class="row2">
+        <div class="fld">
+          <label for="days">Driving days / month</label>
+          <input id="days" type="number" min="4" max="31" step="1" value="21">
+        </div>
+        <div class="fld">
+          <label for="trips">Trips per day</label>
+          <select id="trips">
+            <option value="2">2 (there and back)</option>
+            <option value="4" selected>4 (there &amp; back, 2 runs)</option>
+            <option value="6">6</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="fld">
+        <label for="fare">What you charge per learner / month (R)</label>
+        <input id="fare" type="number" min="0" max="5000" step="10" value="850">
+      </div>
+
+      <div class="row2">
+        <div class="fld">
+          <label for="fuel">Diesel price (R / litre)</label>
+          <input id="fuel" type="number" min="0" max="100" step="0.05" value="22.50">
+        </div>
+        <div class="fld">
+          <label for="consump">Vehicle consumption (km / litre)</label>
+          <input id="consump" type="number" min="1" max="60" step="0.5" value="7">
+        </div>
+      </div>
+
+      <div class="row2">
+        <div class="fld">
+          <label for="driver">Driver cost / day (R)</label>
+          <input id="driver" type="number" min="0" max="5000" step="50" value="450">
+        </div>
+        <div class="fld">
+          <label for="maintenance">Maintenance &amp; tyres / day (R)</label>
+          <input id="maintenance" type="number" min="0" max="3000" step="25" value="180">
+        </div>
+      </div>
+
+      <div class="fld">
+        <label for="tier">MalumeTrack licence tier</label>
+        <select id="tier">
+          <option value="8000" selected>Starter — R8,000 / year</option>
+          <option value="15000">Professional — R15,000 / year</option>
+          <option value="0">Not using MalumeTrack yet</option>
+        </select>
+      </div>
+      <p class="note">Diesel price and driver cost are yours to set — they change monthly and differ by area, so we don't guess them for you. The defaults are placeholders, not quotes.</p>
+    </div>
+
+    <!-- RIGHT: results -->
+    <div class="res">
+      <div class="biglbl">Cost per learner per month</div>
+      <div class="big" id="o-perlearner">—</div>
+      <div class="note" id="o-perlearner-note" style="margin-top:.4rem">Fill in the numbers on the left.</div>
+
+      <div style="margin-top:1.3rem">
+        <div class="kpi"><span>Monthly transport cost</span><b id="o-monthly">—</b></div>
+        <div class="kpi"><span>Monthly income from learners</span><b id="o-income">—</b></div>
+        <div class="kpi"><span>Margin before MalumeTrack</span><b id="o-margin">—</b></div>
+        <div class="kpi"><span>Vehicles needed</span><b id="o-vehicles">—</b></div>
+        <div class="kpi"><span>Drivers needed</span><b id="o-drivers">—</b></div>
+        <div class="kpi"><span>Total km driven / month</span><b id="o-km">—</b></div>
+        <div class="kpi"><span>MalumeTrack per learner / month</span><b id="o-mt">—</b></div>
+        <div class="kpi"><span>Margin after MalumeTrack</span><b id="o-margin2" class="amber">—</b></div>
+      </div>
+
+      <div class="callout" id="o-callout">—</div>
+
+      <label for="o-consent" style="display:flex;gap:.55rem;align-items:flex-start;margin-top:1rem;font-size:.72rem;color:var(--zinc-500);line-height:1.5;cursor:pointer">
+        <input type="checkbox" id="o-consent" name="consent" value="yes" style="margin-top:.15rem;flex-shrink:0">
+        <span>I agree that MalumeTrack may store my details and this calculation so that a licence quote can be sent to me. See the <a href="/privacy.html" style="color:var(--amber)">Privacy Policy</a>.</span>
+      </label>
+      <p class="note" id="o-consent-error" style="display:none;color:#DC2626;margin:.4rem 0 0">Please tick the box above before we send your calculation.</p>
+
+      <button class="cta" id="o-submit" type="button">Send me this calculation</button>
+      <a class="wa" id="o-wa" href="#">Or send it on WhatsApp →</a>
+
+      <div class="exp">
+        <b>How this is calculated.</b> Vehicles = learners ÷ seats, rounded up, and never below one.
+        Monthly km = route km × trips per day × driving days.
+        Fuel cost = monthly km ÷ km per litre × diesel price.
+        Monthly cost = fuel + (drivers × driver cost × days) + (vehicles × maintenance × days).
+        Margin = income − cost. MalumeTrack is added as licence ÷ 12 ÷ learners.
+        <br><br>
+        <b>What we don't do.</b> We don't add a hidden percentage to your fare, we don't take a cut of the
+        driver's money, and we don't quote you a price we can't honour. The licence figures are the published
+        annual licence fees — the only thing we ask is that your number is right.
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <b style="color:var(--zinc-300)">MalumeTrack</b> — Every Child, Accounted For.<br>
+    6790 Blackpool Street, Soshanguve, Pretoria, Gauteng 0152, South Africa ·
+    <a href="https://wa.me/27695337778">WhatsApp 069 533 7778</a> ·
+    <a href="/">Home</a> · <a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a>
+  </div>
+</div>
+
+<script>
+(function(){
+  function $(id){return document.getElementById(id);}
+  function num(id){var v=parseFloat($(id).value);return isNaN(v)?0:v;}
+  function money(n){
+    var neg=n<0, a=Math.abs(n), s;
+    if(a>=1000000)s='R'+(a/1000000).toFixed(2)+'m';
+    else if(a>=1000)s='R'+Math.round(a).toLocaleString('en-ZA');
+    else s='R'+Math.round(a);
+    return (neg?'-':'')+s;
+  }
+  function r2(n){return Math.round(n*100)/100;}
+  function money2(n){return (n<0?'-':'')+'R'+Math.abs(n).toFixed(2);}
+
+  function calc(){
+    var learners=Math.max(1,num('learners'));
+    var seats=Math.max(1,num('seats'));
+    var km=Math.max(0,num('km'));
+    var days=Math.max(1,num('days'));
+    var trips=Math.max(1,num('trips'));
+    var fare=Math.max(0,num('fare'));
+    var fuel=Math.max(0,num('fuel'));
+    var consump=Math.max(0.1,num('consump'));
+    var driver=Math.max(0,num('driver'));
+    var maint=Math.max(0,num('maintenance'));
+    var licence=num('tier');
+
+    var vehicles=Math.max(1,Math.ceil(learners/seats));
+    var drivers=vehicles;
+    var monthlyKm=km*trips*days;
+    var fuelCost=(monthlyKm/consump)*fuel;
+    var driverCost=drivers*driver*days;
+    var maintCost=vehicles*maint*days;
+    var cost=fuelCost+driverCost+maintCost;
+    var income=learners*fare;
+    var margin=income-cost;
+    var mtPerLearner=licence>0?(licence/12)/learners:0;
+    var marginAfter=margin-(licence/12);
+
+    var perLearner=learners>0?cost/learners:0;
+
+    $('o-perlearner').textContent=money(perLearner);
+    $('o-perlearner-note').textContent='What your transport costs you per learner per month, before safety tracking.';
+    $('o-monthly').textContent=money(cost);
+    $('o-income').textContent=money(income);
+    $('o-margin').textContent=money(margin);
+    $('o-vehicles').textContent=vehicles+' vehicle'+(vehicles>1?'s':'');
+    $('o-drivers').textContent=drivers+' driver'+(drivers>1?'s':'');
+    $('o-km').textContent=Math.round(monthlyKm).toLocaleString('en-ZA')+' km';
+    $('o-mt').textContent=licence>0?money2(mtPerLearner):'—';
+    $('o-margin2').textContent=licence>0?money(marginAfter):money(margin);
+
+    var co;
+    if(margin<0){
+      co='<b>Your margin is negative.</b> You are '+money(Math.abs(margin))+' short every month at these numbers. Either the fare needs to rise to about '+money(Math.ceil(perLearner/50)*50)+' per learner, or the route needs fewer vehicles or a shorter run. Fix it before you add anything else on top.';
+    }else if(licence>0 && marginAfter<margin){
+      co='<b>Your margin is '+money(margin)+' before MalumeTrack and '+money(marginAfter)+' after it.</b> The licence is '+money(licence/12)+' a month for the school — '+money2(mtPerLearner)+' per learner, or '+r2((licence/12)/margin*100)+'% of what you already have in the pot. That is the whole cost of knowing where every child is.';
+    }else{
+      co='<b>You are running '+money(margin)+' a month in margin.</b> With '+vehicles+' vehicle'+(vehicles>1?'s':'')+' and '+drivers+' driver'+(drivers>1?'s':'')+' on the road, one incident costs you more than a month of margin. That is what the tracking is for.';
+    }
+    $('o-callout').innerHTML=co;
+
+    var msg='MalumeTrack cost calculation\n'
+      +'Learners: '+learners+' | Seats per vehicle: '+seats+'\n'
+      +'Route: '+km+' km return | '+trips+' trips/day | '+days+' days/month\n'
+      +'Monthly km: '+Math.round(monthlyKm).toLocaleString('en-ZA')+'\n'
+      +'Vehicles: '+vehicles+' | Drivers: '+drivers+'\n'
+      +'Fare charged: R'+fare+' per learner/month\n'
+      +'Monthly cost: '+money(cost)+' | Income: '+money(income)+' | Margin: '+money(margin)+'\n'
+      +'Cost per learner: '+money(perLearner)+'\n'
+      +(licence>0?'MalumeTrack ('+(licence===8000?'Starter':'Professional')+'): '+money(licence/12)+'/month, '+money2(mtPerLearner)+' per learner\n':'')
+      +'Please confirm these figures with me.';
+    window.__calcMsg=msg;
+    $('o-wa').href='https://wa.me/27695337778?text='+encodeURIComponent(msg);
+    return {learners:learners,perLearner:perLearner,cost:cost,margin:margin,vehicles:vehicles,msg:msg};
+  }
+
+  var ids=['learners','seats','km','days','trips','fare','fuel','consump','driver','maintenance','tier'];
+  ids.forEach(function(id){
+    var el=$(id);
+    el.addEventListener('input',calc);
+    el.addEventListener('change',calc);
+  });
+  calc();
+
+  // ---- real lead capture: Web3Forms (the same key KG's other sites already use)
+  var KEY='95278f30-1508-4e04-a09c-09c91e19814b';
+  $('o-submit').addEventListener('click',function(){
+    var consent=$('o-consent');
+    var consentErr=$('o-consent-error');
+    if(!consent||!consent.checked){
+      if(consentErr)consentErr.style.display='block';
+      if(consent)consent.focus();
+      return;
+    }
+    if(consentErr)consentErr.style.display='none';
+    var c=calc();
+    var name=prompt('Your name (so we can send the licence quote):');
+    if(name===null||!name.trim())return;
+    var email=prompt('Your email address:');
+    if(email===null||!email.trim())return;
+    var phone=prompt('Your WhatsApp number:');
+    if(phone===null||!phone.trim())return;
+    var school=prompt('School name:');
+    if(school===null)school='';
+    var body={
+      access_key:KEY,
+      subject:'School transport cost calculation — '+(school||'(school name not given)'),
+      from_name:name,
+      email:email,
+      phone:phone,
+      school:school,
+      message:c.msg
+        +'\nConsent to store details and calculation: yes'
+        +'\nConsent given: '+new Date().toISOString()
+        +'\nPolicy version: terms-privacy-2026-12-24',
+      source:'malumetrack-calculator'
+    };
+    var btn=this; btn.disabled=true; btn.textContent='Sending…';
+    fetch('https://api.web3forms.com/submit',{
+      method:'POST',
+      headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify(body)
+    }).then(function(r){return r.json();}).then(function(j){
+      btn.disabled=false;
+      if(j&&j.success){
+        btn.textContent='Sent — check your inbox';
+      }else{
+        btn.textContent='Send on WhatsApp instead';
+      }
+    }).catch(function(){
+      btn.disabled=false;
+      btn.textContent='Send on WhatsApp instead';
+    });
+  });
+})();
+</script>
+</body>
+</html>

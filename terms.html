@@ -2,139 +2,123 @@
 <html lang="en-ZA"><head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Terms of Service — ScholarTrack</title>
+<title>Terms of Service — MalumeTrack</title>
+<meta name="description" content="The terms governing your use of the MalumeTrack school-transport app."/>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='116' fill='%2318181B'/><path d='M 116 388 L 116 168 Q 116 148 136 160 L 232 232 L 328 160 Q 348 148 348 168 L 348 388' fill='none' stroke='%23D97706' stroke-width='52' stroke-linecap='round' stroke-linejoin='round'/><path d='M 156 388 L 356 388' fill='none' stroke='%23FBB824' stroke-width='10' stroke-linecap='round' stroke-dasharray='28 20'/></svg>">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<meta name="theme-color" content="#09090B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--amber:#D97706;--black:#09090B;--surface:#111118;--surface-2:#18181F;--white:#FAFAFA;--muted:#A1A1AA}
+:root{
+  --zinc-950:#09090B;--zinc-900:#18181B;--zinc-800:#27272A;--zinc-700:#3F3F46;
+  --zinc-500:#71717A;--zinc-400:#A1A1AA;--zinc-300:#D4D4D8;--zinc-50:#FAFAFA;
+  --amber:#D97706;--amber-light:#FBB824;
+  --font-display:'Syne',sans-serif;--font-body:'DM Sans',sans-serif;--font-mono:'DM Mono',monospace
+}
 *{box-sizing:border-box}
-body{margin:0;background:var(--black);color:var(--white);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
-.wrap{max-width:760px;margin:0 auto;padding:48px 24px 96px}
+body{margin:0;background:var(--zinc-950);color:var(--zinc-300);font-family:var(--font-body);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px 6rem}
 a{color:var(--amber);text-decoration:none}
-a:hover{text-decoration:underline}
-header{display:flex;align-items:center;gap:10px;margin-bottom:8px}
-header .dot{width:12px;height:12px;border-radius:3px;background:var(--amber)}
-header .name{font-weight:800;letter-spacing:.04em;font-size:1.05rem}
-h1{font-size:1.9rem;letter-spacing:-.01em;margin:.2em 0 .1em}
-h2{font-size:1.2rem;color:var(--amber);margin:2.2em 0 .6em;letter-spacing:.01em}
-p,li{color:#E4E4E7}
-p{margin:.6em 0}
-ul{padding-left:1.3em}
-li{margin:.35em 0}
-hr{border:none;border-top:1px solid #27272A;margin:2.4em 0}
-code{background:var(--surface-2);padding:.12em .4em;border-radius:5px;font-size:.9em;color:var(--amber)}
-.foot{margin-top:3rem;padding-top:1.5rem;border-top:1px solid #27272A;color:var(--muted);font-size:.85rem}
+a:hover{color:var(--amber-light);text-decoration:underline}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:4px}
+.top{display:flex;align-items:center;gap:.6rem;padding:2rem 0;border-bottom:1px solid var(--zinc-800)}
+.brand-mark{width:26px;height:26px;flex-shrink:0}
+.brand-word{font-family:var(--font-display);font-size:1rem;font-weight:700;letter-spacing:-.01em;color:var(--zinc-50);margin-right:auto}
+.brand-word b{font-weight:700;color:var(--amber)}
+.back{font-family:var(--font-mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--zinc-500);transition:color .2s linear}
+.back:hover{color:var(--amber);text-decoration:none}
+h1{font-family:var(--font-display);font-size:clamp(2rem,5vw,2.7rem);font-weight:800;letter-spacing:-.03em;line-height:1.05;color:var(--zinc-50);margin:3rem 0 1rem}
+.meta{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--zinc-500);display:flex;gap:.9rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.meta b{color:var(--amber);font-weight:500}
+h2{font-family:var(--font-display);font-size:1.22rem;font-weight:700;letter-spacing:-.015em;color:var(--zinc-50);margin:3rem 0 .85rem;padding-top:1.6rem;border-top:1px solid var(--zinc-800)}
+p{margin:.85em 0;max-width:65ch}
+strong{color:var(--zinc-50);font-weight:600}
+ul{padding-left:1.15em;margin:.85em 0}
+li{margin:.5em 0}
+li::marker{color:var(--amber)}
+code{font-family:var(--font-mono);font-size:.85em;background:var(--zinc-900);border:1px solid var(--zinc-800);padding:.1em .4em;border-radius:6px;color:var(--amber-light);white-space:nowrap}
+.foot{margin-top:4rem;padding-top:1.5rem;border-top:1px solid var(--zinc-800);font-family:var(--font-mono);font-size:.72rem;letter-spacing:.08em;color:var(--zinc-500)}
+@media(max-width:600px){body{font-size:16px}.wrap{padding:0 18px 4rem}}
 </style></head><body>
 <div class="wrap">
-<header><span class="dot"></span><span class="name">SCHOLARTRACK</span></header>
-<h1>ScholarTrack Terms of Service</h1>
+<div class="top">
+  <svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="116" fill="#18181B"/><path d="M 116 388 L 116 168 Q 116 148 136 160 L 232 232 L 328 160 Q 348 148 348 168 L 348 388" fill="none" stroke="#D97706" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/><path d="M 156 388 L 356 388" fill="none" stroke="#FBB824" stroke-width="10" stroke-linecap="round" stroke-dasharray="28 20"/></svg>
+  <span class="brand-word">Malume<b>Track</b></span>
+  <a class="back" href="./">← Back to site</a>
+</div>
+<h1>Terms of Service</h1>
+<div class="meta"><span><b>Version 1.0</b></span><span>Effective 9 August 2026</span><span>South Africa</span></div>
 
-<p><strong>Version 1.0</strong> · Effective date: 9 August 2026</p>
-
-<p>These Terms govern your use of the MalumeScholarTrack mobile application</p>
-<p>(&quot;the App&quot;) operated by ScholarTrack (&quot;we&quot;, &quot;us&quot;). By creating an account you</p>
-<p>confirm that you have read and accept these Terms and the <strong>Privacy Policy</strong></p>
-<p>(<code>scholartrack.co.za/privacy</code>). If we change these Terms we will ask you to</p>
-<p>accept the new version before you continue (the App&#x27;s <code>CONSENT_VERSION</code> is</p>
-<p>bumped and you are re-prompted).</p>
-
-<hr/>
+<p>These Terms govern your use of the MalumeTrack mobile application (&quot;the App&quot;) operated by MalumeTrack (&quot;we&quot;, &quot;us&quot;). By creating an account you confirm that you have read and accept these Terms and the <strong>Privacy Policy</strong> (<a href="privacy.html"><code>malumetrack.co.za/privacy.html</code></a>). If we change these Terms we will ask you to accept the new version before you continue (the App&#x27;s <code>CONSENT_VERSION</code> is bumped and you are re-prompted).</p>
 
 <h2>1. Eligibility and accounts</h2>
 
 <ul>
 <li>You must be 18 or older to create an account.</li>
-<li>A parent or legal guardian registers and acts on behalf of a child and</li>
-<p>  consents to the child&#x27;s data and location being processed as described in the</p>
-<p>  Privacy Policy.</p>
-<li>You agree to provide accurate information and to keep your login secure. You</li>
-<p>  are responsible for activity on your account.</p>
+<li>A parent or legal guardian registers and acts on behalf of a child and consents to the child&#x27;s data and location being processed as described in the Privacy Policy.</li>
+<li>You agree to provide accurate information and to keep your login secure. You are responsible for activity on your account.</li>
 </ul>
 
 <h2>2. Parents</h2>
 
 <ul>
-<li>You are responsible for the accuracy of your children&#x27;s information and for</li>
-<p>  having the authority to consent to a driver transporting your child.</p>
-<li>You consent to <strong>precise location tracking of the trip</strong> (collected from the</li>
-<p>  driver&#x27;s device while a trip is active, including in the background) and to</p>
-<p>  geofence arrival alerts, for the safety of your child.</p>
-<li>You may withdraw location consent in Settings at any time; doing so stops</li>
-<p>  live tracking for your trips.</p>
+<li>You are responsible for the accuracy of your children&#x27;s information and for having the authority to consent to a driver transporting your child.</li>
+<li>You consent to <strong>precise location tracking of the trip</strong> (collected from the driver&#x27;s device while a trip is active, including in the background) and to geofence arrival alerts, for the safety of your child.</li>
+<li>You may withdraw location consent in Settings at any time; doing so stops live tracking for your trips.</li>
 </ul>
 
 <h2>3. Drivers</h2>
 
 <ul>
-<li>You must hold a valid South African driving licence and, where required, a</li>
-<p>  valid Professional Driving Permit (PDP), and you must keep them current.</p>
-<li>You agree that your RSA ID number is validated (format and checksum) and that</li>
-<p>  your compliance documents may be reviewed before trips are assigned.</p>
-<li>You must drive lawfully and safely, follow the assigned route, and keep the</li>
-<p>  App running during active trips so location sharing works.</p>
-<li>The App may run a background location task during active trips; you can</li>
-<p>  stop it by going offline or ending the trip.</p>
+<li>You must hold a valid South African driving licence and, where required, a valid Professional Driving Permit (PDP), and you must keep them current.</li>
+<li>You agree that your RSA ID number is validated (format and checksum) and that your compliance documents may be reviewed before trips are assigned.</li>
+<li>You must drive lawfully and safely, follow the assigned route, and keep the App running during active trips so location sharing works.</li>
+<li>The App may run a background location task during active trips; you can stop it by going offline or ending the trip.</li>
 </ul>
 
 <h2>4. The service</h2>
 
-<p>ScholarTrack is a coordination platform. We are <strong>not</strong> a common carrier, the</p>
-<p>employer of any driver, or a transport operator. We do not guarantee that a</p>
-<p>driver or trip will be available, that any trip will be completed, or that</p>
-<p>tracking will be uninterrupted. The service is provided on a reasonable-effort</p>
-<p>basis.</p>
+<p>MalumeTrack is a coordination platform. We are <strong>not</strong> a common carrier, the employer of any driver, or a transport operator. We do not guarantee that a driver or trip will be available, that any trip will be completed, or that tracking will be uninterrupted. The service is provided on a reasonable-effort basis.</p>
 
 <h2>5. SOS and emergency</h2>
 
-<p>The SOS feature sends an alert and push notification to your emergency</p>
-<p>contacts. <strong>It is not a substitute for emergency services.</strong> In a</p>
-<p>life-threatening emergency call <strong>10111</strong> (Police) or <strong>10177</strong> (Ambulance).</p>
-<p>We do not guarantee that an SOS will be received or acted on.</p>
+<p>The SOS feature sends an alert and push notification to your emergency contacts. <strong>It is not a substitute for emergency services.</strong> In a life-threatening emergency call <strong>10111</strong> (Police) or <strong>10177</strong> (Ambulance). We do not guarantee that an SOS will be received or acted on.</p>
 
 <h2>6. Payments</h2>
 
-<p>Payments are processed by Paystack. You agree to Paystack&#x27;s terms for card</p>
-<p>processing. Fees, if any, are shown before you pay. Refunds, where applicable,</p>
-<p>are handled per our refund policy and Paystack&#x27;s rules.</p>
+<p>Payments are processed by Paystack. You agree to Paystack&#x27;s terms for card processing. Fees, if any, are shown before you pay. Refunds, where applicable, are handled per our refund policy and Paystack&#x27;s rules.</p>
 
 <h2>7. Privacy and data</h2>
 
-<p>Your use of the App is governed by the <strong>Privacy Policy</strong>, which is</p>
-<p>incorporated into these Terms. In particular, you have rights to access and</p>
-<p>erase your data (see the Privacy Policy).</p>
+<p>Your use of the App is governed by the <strong>Privacy Policy</strong>, which is incorporated into these Terms. In particular, you have rights to access and erase your data (see the Privacy Policy).</p>
 
 <h2>8. Acceptable use</h2>
 
-<p>You may not use the App to: provide false information; use another person&#x27;s</p>
-<p>identity; misuse any API key, authentication credential, or API to access data you are not entitled to; scrape or reverse-engineer the service; or use it for anything unlawful.</p>
+<p>You may not use the App to: provide false information; use another person&#x27;s identity; misuse any API key, authentication credential, or API to access data you are not entitled to; scrape or reverse-engineer the service; or use it for anything unlawful.</p>
 
 <h2>9. Liability</h2>
 
-<p>To the extent permitted by South African law, the App and the service are</p>
-<p>provided &quot;as is&quot; without warranties of any kind, and our liability for any</p>
-<p>claim arising out of the service is limited to the amount you paid us in the</p>
-<p>three months before the claim. Nothing in these Terms limits liability that</p>
-<p>cannot be limited under South African law.</p>
+<p>To the extent permitted by South African law, the App and the service are provided &quot;as is&quot; without warranties of any kind, and our liability for any claim arising out of the service is limited to the amount you paid us in the three months before the claim. Nothing in these Terms limits liability that cannot be limited under South African law.</p>
 
 <h2>10. Termination</h2>
 
-<p>You may delete your account at any time (<strong>Settings → Data &amp; Privacy → Delete my account</strong>), which erases your data and removes your account.</p>
-<p>or terminate accounts that breach these Terms.</p>
+<p>You may delete your account at any time (<strong>Settings → Data &amp; Privacy → Delete my account</strong>), which erases your data and removes your account. We may suspend or terminate accounts that breach these Terms.</p>
 
 <h2>11. Changes to these Terms</h2>
 
-<p>We may update these Terms. Material changes will require you to accept the new</p>
-<p>version in the App before continuing. The current version is always at</p>
-<p><code>scholartrack.co.za/terms</code>.</p>
+<p>We may update these Terms. Material changes will require you to accept the new version in the App before continuing. The current version is always at <code>malumetrack.co.za/terms.html</code>.</p>
 
 <h2>12. Governing law</h2>
 
-<p>These Terms are governed by the laws of the Republic of South Africa. Any</p>
-<p>dispute is subject to the exclusive jurisdiction of the South African courts,</p>
-<p>unless you are a consumer entitled to approach another forum.</p>
+<p>These Terms are governed by the laws of the Republic of South Africa. Any dispute is subject to the exclusive jurisdiction of the South African courts, unless you are a consumer entitled to approach another forum.</p>
 
 <h2>13. Contact</h2>
+<p>MalumeTrack (Pty) Ltd &middot; 6790 Blackpool Street, Soshanguve, Pretoria, Gauteng 0152, South Africa.<br>
+Phone and WhatsApp: <a href="tel:+27695337778">+27 69 533 7778</a> &mdash; this is the channel we answer on.<br>
+Privacy enquiries: ask for the Information Officer on the same number. Company registration details are available on request.</p>
 
-<p>ScholarTrack · <code>support@scholartrack.co.za</code> · <code>[physical address, RSA]</code>.</p>
-<p>Privacy enquiries: Information Officer, <code>io@scholartrack.co.za</code>.</p>
-
-<div class="foot">ScholarTrack · Every Child, Accounted For · <a href="/">scholartrack.co.za</a></div>
+<div class="foot">MalumeTrack · Every Child, Accounted For · <a href="./">malumetrack.co.za</a></div>
 </div></body></html>
